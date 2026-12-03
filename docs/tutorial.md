@@ -67,7 +67,7 @@ Restart the server and enter the `addtask` command. If you typed it in correctly
 To store tasks that you create, you'll need to add a new table to the database. Find the `database_schemas` configuration setting and change add a new *tasks* table:
 
 ```py
-database_schemas   = {
+database_schemas = {
     "users": "CREATE TABLE users (username VARCHAR(255), password VARCHAR(255))",
     "tasks": "CREATE TABLE tasks (id INTEGER PRIMARY KEY, name TEXT NOT NULL, created_by TEXT NOT NULL)"
 }
