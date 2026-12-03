@@ -121,7 +121,9 @@ Now that tasks are saved to the database, we need a way to read them. We will ad
 ```py
 @database_access()
 def get_tasks(self):
-    return cursor.execute("SELECT id, name, created_by FROM tasks ORDER BY id").fetchall()
+    return cursor.execute(
+        "SELECT id, name, created_by FROM tasks ORDER BY id"
+    ).fetchall()
 ```
 
 [Command to use this function along with the built in show table function]
