@@ -1,6 +1,6 @@
 # SSH-ControlPanel
 
-[Quick Start](#quick-start) · [Example](docs/tutorial.md) · [Create your own panel](docs/customization.md) · [Reference](docs/reference.md)
+[Quick Start](#quick-start) · [Example](docs/tutorial.md) · [Create your own panel](docs/customization.md) · [Reference](docs/reference.md) · [How it works](docs/how-it-works.md)
 
 ## What is SSH-ControlPanel?
 
