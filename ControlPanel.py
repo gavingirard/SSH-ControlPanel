@@ -16,7 +16,6 @@ MAX_CONNECTIONS    = 50
 PUBLIC_SSH_BANNER  = "SSH-2.0-OpenSSH_8.2p1 Ubuntu-4ubuntu0.1"
 
 TERMINAL_TITLE_BAR = "Project Name >> [$user] - Connected from [$ip] - Session ID [$sid]"
-WELCOME_MESSAGE    = " Welcome, $user"
 LOGIN_FAILED       = " Incorrect login credentials, please connect again.\r\n"
 COMMAND_UNKNOWN    = "\r Command '$command' not found.\r\n"
 COMMAND_PROHIBITED = "\r You do not have permission to execute '$command'. This is reserved for the root user. If you believe this is an error, please contact the system administrator.\r\n"
